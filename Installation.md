@@ -5,16 +5,19 @@
 
 ## 1. Download
 
-1. Download `WICKit.exe` and `SHA256SUMS` from the [latest release](https://github.com/Bastian-Noel/WICKit/releases/latest).
-2. Compare the hash:
+Download **`WICKit.exe`** from the [latest release](https://github.com/Bastian-Noel/WICKit/releases/latest) and run it.
 
-   ```powershell
-   Get-FileHash .\WICKit.exe -Algorithm SHA256
-   ```
+> [!NOTE]
+> The executable is **not code-signed**: the first time, Windows may show a blue SmartScreen warning. Click
+> *More info* › *Run anyway*.
 
-> [!WARNING]
-> The executable is **not code-signed**. SmartScreen may warn on first launch (*More info* › *Run anyway*), so check the
-> hash against `SHA256SUMS` first.
+### Verify the download (developers, IT)
+
+Download `SHA256SUMS` from the same release and compare it with the file before running it:
+
+```powershell
+Get-FileHash .\WICKit.exe -Algorithm SHA256   # must match the WICKit.exe line of SHA256SUMS
+```
 
 `WICKit.exe` is the only file you need: it contains the app, the command-line tool and the codecs.
 
