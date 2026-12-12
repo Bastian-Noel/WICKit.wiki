@@ -41,7 +41,7 @@ handles well (JPEG, PNG…): every format it adds is optional, and uninstalling 
 
 ## In one minute
 
-1. Download `WICKit.exe` from the [latest release](https://github.com/Bastian-Noel/WICKit/releases/latest) and check its
+1. Download `WICKit.exe` from the [Releases page](https://github.com/Bastian-Noel/WICKit/releases) and check its
    SHA-256 (the executable is not code-signed).
 2. Run it: the wizard offers **Installer** or **Portable** mode and the recommended formats (one administrator prompt).
 3. Open a folder with a WebP, JPEG XL, PSD or TGA file in File Explorer: thumbnails and the Details pane should appear

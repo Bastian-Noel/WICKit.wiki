@@ -5,7 +5,7 @@
 
 ## 1. Download
 
-Download **`WICKit.exe`** from the [latest release](https://github.com/Bastian-Noel/WICKit/releases/latest) and run it.
+Download **`WICKit.exe`** from the [Releases page](https://github.com/Bastian-Noel/WICKit/releases) and run it.
 
 > [!NOTE]
 > The executable is **not code-signed**: the first time, Windows may show a blue SmartScreen warning. Click
