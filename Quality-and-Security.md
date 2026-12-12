@@ -38,7 +38,7 @@ Anything that registers real codecs runs in **Windows Sandbox**, never on a deve
   decoders (pixels identical), Windows' own formats left intact, registry identical after uninstall. Last recorded run
   (2026-12-10, all seven modules plus the HEVC plugin): **299 / 299 checks**.
 - **App install test** (`tools/sandbox/test-app-install.ps1`): Installer and Portable modes, silent install, shortcut,
-  uninstall, clean `%TEMP%`. Last recorded run: **26 / 26 checks** (2026-12-12, `release` package with the legacy module).
+  uninstall, clean `%TEMP%`. Last recorded run: **69 / 69 checks** in 92 s (2026-12-12, `release` package with the seven image modules: install in both modes, icons, Convert to PNG/JPEG, property columns, uninstall).
 
 ## Known limits
 
