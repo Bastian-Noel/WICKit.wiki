@@ -1,0 +1,1 @@
+WICKit is free software, [GPL-3.0-or-later](Licensing) · [Repository](https://github.com/Bastian-Noel/WICKit) · [Issues](https://github.com/Bastian-Noel/WICKit/issues) · [Security policy](https://github.com/Bastian-Noel/WICKit/blob/main/SECURITY.md) · [Releases](https://github.com/Bastian-Noel/WICKit/releases)
